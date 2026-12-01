@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**mrcalmeida5/mrcalmeida5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Marco Almeida
 
-Here are some ideas to get you started:
+### 💻 Software Developer | Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy developing software, solving problems and exploring new technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+- 💻 **Languages:** C#, Python, SQL
+- ⚙️ **Frameworks:** .NET, ASP.NET Core
+- 🧩 **ORM:** Entity Framework
+- 🗄️ **Databases:** SQL Server, Oracle Database
+- 🔄 **Messaging & Event-Driven Architecture**
+- 🔧 **Version Control:** Git, GitHub
+
+## 🧠 Areas of Interest
+
+- 🏗️ Software Architecture
+- ⚡ Backend Development
+- 🔄 Distributed Systems
+- 🧹 Clean Code & Best Practices
+- 📚 Continuous Learning
+
+---
+
+## 📫 Find Me
+
+🐙 [GitHub Profile](https://github.com/mrcalmeida5)
+
+---
+
+### ⚡ Keep learning. Keep building.
